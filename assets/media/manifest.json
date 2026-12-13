@@ -1,0 +1,213 @@
+{
+  "seco": [
+    {
+      "type": "image",
+      "src": "assets/media/seco/seco-01.webp"
+    }
+  ],
+  "fira": [
+    {
+      "type": "video",
+      "src": "assets/media/fira/fira-01.mp4",
+      "poster": "assets/media/fira/fira-01-poster.webp"
+    },
+    {
+      "type": "image",
+      "src": "assets/media/fira/fira-02.webp"
+    }
+  ],
+  "ccac-2025": [
+    {
+      "type": "image",
+      "src": "assets/media/ccac-2025/ccac-2025-01.webp"
+    },
+    {
+      "type": "image",
+      "src": "assets/media/ccac-2025/ccac-2025-02.webp"
+    },
+    {
+      "type": "image",
+      "src": "assets/media/ccac-2025/ccac-2025-03.webp"
+    },
+    {
+      "type": "image",
+      "src": "assets/media/ccac-2025/ccac-2025-04.webp"
+    },
+    {
+      "type": "image",
+      "src": "assets/media/ccac-2025/ccac-2025-05.webp"
+    }
+  ],
+  "teaching": [
+    {
+      "type": "image",
+      "src": "assets/media/teaching/teaching-01.webp"
+    },
+    {
+      "type": "video",
+      "src": "assets/media/teaching/teaching-02.mp4",
+      "poster": "assets/media/teaching/teaching-02-poster.webp"
+    },
+    {
+      "type": "image",
+      "src": "assets/media/teaching/teaching-03.webp"
+    },
+    {
+      "type": "video",
+      "src": "assets/media/teaching/teaching-04.mp4",
+      "poster": "assets/media/teaching/teaching-04-poster.webp"
+    },
+    {
+      "type": "image",
+      "src": "assets/media/teaching/teaching-05.webp"
+    }
+  ],
+  "duquexii": [
+    {
+      "type": "image",
+      "src": "assets/media/duquexii/duquexii-01.webp"
+    },
+    {
+      "type": "image",
+      "src": "assets/media/duquexii/duquexii-02.webp"
+    },
+    {
+      "type": "image",
+      "src": "assets/media/duquexii/duquexii-03.webp"
+    }
+  ],
+  "unitree-g1": [
+    {
+      "type": "image",
+      "src": "assets/media/unitree-g1/unitree-g1-01.webp"
+    },
+    {
+      "type": "video",
+      "src": "assets/media/unitree-g1/unitree-g1-02.mp4",
+      "poster": "assets/media/unitree-g1/unitree-g1-02-poster.webp"
+    },
+    {
+      "type": "video",
+      "src": "assets/media/unitree-g1/unitree-g1-03.mp4",
+      "poster": "assets/media/unitree-g1/unitree-g1-03-poster.webp"
+    },
+    {
+      "type": "image",
+      "src": "assets/media/unitree-g1/unitree-g1-04.webp"
+    }
+  ],
+  "giap": [
+    {
+      "type": "image",
+      "src": "assets/media/giap/giap-01.webp"
+    },
+    {
+      "type": "image",
+      "src": "assets/media/giap/giap-02.webp"
+    },
+    {
+      "type": "image",
+      "src": "assets/media/giap/giap-03.webp"
+    },
+    {
+      "type": "image",
+      "src": "assets/media/giap/giap-04.webp"
+    },
+    {
+      "type": "image",
+      "src": "assets/media/giap/giap-05.webp"
+    },
+    {
+      "type": "image",
+      "src": "assets/media/giap/giap-06.webp"
+    },
+    {
+      "type": "image",
+      "src": "assets/media/giap/giap-07.webp"
+    }
+  ],
+  "msc-graduation": [
+    {
+      "type": "image",
+      "src": "assets/media/msc-graduation/msc-graduation-01.webp"
+    }
+  ],
+  "icra-2026": [
+    {
+      "type": "image",
+      "src": "assets/media/icra-2026/icra-2026-01.webp"
+    },
+    {
+      "type": "video",
+      "src": "assets/media/icra-2026/icra-2026-02.mp4",
+      "poster": "assets/media/icra-2026/icra-2026-02-poster.webp"
+    },
+    {
+      "type": "image",
+      "src": "assets/media/icra-2026/icra-2026-03.webp"
+    },
+    {
+      "type": "image",
+      "src": "assets/media/icra-2026/icra-2026-04.webp"
+    },
+    {
+      "type": "image",
+      "src": "assets/media/icra-2026/icra-2026-05.webp"
+    },
+    {
+      "type": "image",
+      "src": "assets/media/icra-2026/icra-2026-06.webp"
+    },
+    {
+      "type": "image",
+      "src": "assets/media/icra-2026/icra-2026-07.webp"
+    }
+  ],
+  "drones": [
+    {
+      "type": "image",
+      "src": "assets/media/drones/drones-01.webp"
+    },
+    {
+      "type": "video",
+      "src": "assets/media/drones/drones-02.mp4",
+      "poster": "assets/media/drones/drones-02-poster.webp"
+    },
+    {
+      "type": "video",
+      "src": "assets/media/drones/drones-03.mp4",
+      "poster": "assets/media/drones/drones-03-poster.webp"
+    },
+    {
+      "type": "video",
+      "src": "assets/media/drones/drones-04.mp4",
+      "poster": "assets/media/drones/drones-04-poster.webp"
+    }
+  ],
+  "cobotica-2025": [
+    {
+      "type": "image",
+      "src": "assets/media/cobotica-2025/cobotica-2025-01.webp"
+    },
+    {
+      "type": "image",
+      "src": "assets/media/cobotica-2025/cobotica-2025-02.webp"
+    },
+    {
+      "type": "image",
+      "src": "assets/media/cobotica-2025/cobotica-2025-03.webp"
+    }
+  ],
+  "bsc-graduation": [
+    {
+      "type": "image",
+      "src": "assets/media/bsc-graduation/bsc-graduation-01.webp"
+    }
+  ],
+  "press": [
+    {
+      "type": "image",
+      "src": "assets/media/press/press-01.webp"
+    }
+  ]
+}
