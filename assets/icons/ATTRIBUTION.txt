@@ -1,0 +1,7 @@
+LinkedIn, Google Scholar and ORCID images: reused from the original supplied website.
+CvLAC mark: cropped from the supplied CvLAC screenshot.
+GitHub and Instagram marks: Font Awesome Free 6, CC BY 4.0, https://fontawesome.com/license/free (color modified).
+Email: locally drawn envelope pictogram.
+MATLAB: locally drawn illustrative fallback, not an official MathWorks logo. Official MATLAB icon (MathWorks, via Wikimedia Commons): https://commons.wikimedia.org/wiki/File:Matlab_icon.png. Used as an optional online image; offline fallback supplied.
+ResearchGate, Scopus and Web of Science: locally drawn typographic identifiers (RG, S, WoS), not official logos.
+All brand marks remain the property of their respective owners.
